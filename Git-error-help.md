@@ -1,6 +1,3 @@
-Git error and solutions
-===========
-
 1. Pushing to Git returning Error Code 403 fatal: HTTP request failed
 
     Edit .git/config file under your repo directory
